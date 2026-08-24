@@ -1,0 +1,35 @@
+{
+  "name": "dsh-vibe-check",
+  "version": "0.1.0",
+  "description": "Session vibe detector for DeepSeek Harness: reads the emotional weather of a conversation (sentiment, activity, errors) and coaches the agent's tone via injected context.",
+  "type": "module",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "README.md",
+    "README.zh.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "plugin",
+    "cordis",
+    "vibe",
+    "sentiment",
+    "emotion",
+    "context"
+  ],
+  "license": "MIT",
+  "scripts": {
+    "test": "node test/smoke.mjs"
+  },
+  "dependencies": {
+    "@deepseek-ai/schemastery": "^3.18.1"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "^4.0.1"
+  }
+}

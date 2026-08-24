@@ -1,0 +1,18 @@
+# Example: wire dsh-vibe-check into a profile's cordis.patch.yml
+#
+# Patch inserts use the `insert:` list form (a bare `id` entry would target
+# an *existing* entry instead of adding a new one).
+#
+# Install first:  dsh plugin --profile web add dsh-vibe-check
+
+- insert:
+    - id: vibe-check
+      name: dsh-vibe-check
+      config:
+        emoji: true            # weather emoji in the report
+        language: auto         # auto | zh | en
+        minIntervalMs: 120000  # 0 = every fresh user turn; default 2 minutes
+        showActivity: true     # tool calls / file edits / errors
+        showGuidance: true     # mood-adaptive coaching line
+        logPath: ""            # e.g. "vibe.jsonl" to log readings (relative to the profile dir)
+        editTools: [write, edit]
